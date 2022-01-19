@@ -27,6 +27,8 @@ Applcation en ligne, mettant en relation des enfants en difficultés scolaire, a
 > \+ Réduction des risques (sécurité, conformité, erreurs, dépenses financières)  et/ou activation de nouvelles opportunités
 
 > \+ Coût du retard
+
+> = **CoD**
 - Estimation de la User story (E de INVEST correspondant au coût)
 - Calcul du WSJF :
 > **WSJF = CoD/Estimation de la User story**
