@@ -20,11 +20,11 @@ Applcation en ligne, mettant en relation des enfants en difficultés scolaire, a
 - “Want to have but Won’t have”, les fonctionnalités souhaitables, mais reportées.
 2. Modèle de hiérarchisation WSJF ou priorisation par l'effort (Weighted Shortest Job First)
 -   Calcul du CoD (Cost of Delay) : 
->  Valeur métier
+>  Valeur métier (valeur de la fonctionnalité pour l’entreprise)
 
 > \+ Importance du délai de livraison
 
-> \+ Réduction des risques (sécurité, conformité, erreurs, dépenses financières)  et/ou activation de nouvelles opportunités
+> \+ Réduction des risques (sécurité, conformité, erreurs, dépenses financières) et/ou activation de nouvelles opportunités
 
 > = **CoD**
 - **Durée** correspondant à l'estimation de la User story par l'équipe (critère E de INVEST, colonne Coût)
