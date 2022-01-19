@@ -29,9 +29,9 @@ Applcation en ligne, mettant en relation des enfants en difficultés scolaire, a
 > \+ Coût du retard
 
 > = **CoD**
-- **Taille de la tâche** correspondant à l'estimation de la User story (critère E de INVEST, colonne Coût)
+- *Durée** correspondant à l'estimation de la User story (critère E de INVEST, colonne Coût)
 - Calcul du WSJF :
-> **WSJF = CoD / Taille de la tâche**
+> **WSJF = CoD / Durée**
 
 ## Tâches
 ### Critères SMART
