@@ -18,7 +18,7 @@ Applcation en ligne, mettant en relation des enfants en difficultés scolaire, a
 - “Should have”, les fonctionnalités importantes.
 - “Could have”, les fonctionnalités de confort.
 - “Want to have but Won’t have”, les fonctionnalités souhaitables, mais reportées.
-2. **Modèle de hiérarchisation WSJF Weighted Shortest Job First ou priorisation par l'effort (critère V de INVEST, colonne Valeur)**
+2. **Modèle de hiérarchisation WSJF Weighted Shortest Job First ou priorisation par l'effort (critère V de INVEST, colonne Valeur du backlog)**
 - Calcul du CoD (Cost of Delay) : 
    >  Valeur métier (valeur de la fonctionnalité pour l’entreprise)
 
@@ -27,7 +27,7 @@ Applcation en ligne, mettant en relation des enfants en difficultés scolaire, a
    > \+ Réduction des risques (sécurité, conformité, erreurs, dépenses financières) et/ou activation de nouvelles opportunités
 
    > = **CoD**
-- **Durée** correspondant à l'estimation de la User Story par l'équipe (critère E de INVEST, colonne Coût)
+- **Durée** correspondant à l'estimation de la User Story par l'équipe (critère E de INVEST, colonne Coût du backlog)
 - Calcul du WSJF :
    > **WSJF = CoD / Durée**
 
