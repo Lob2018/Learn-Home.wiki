@@ -4,7 +4,7 @@
 
 
 Applcation en ligne, mettant en relation des enfants en difficultés scolaire, avec des bénévoles.
-## Backlog
+## [Backlog](https://github.com/Lob2018/Learn-Home/blob/main/Backlog.pdf)
 ### Critères INVEST de l'User Story
 - Independent → Pas de dépendance entre les User Stories.
 - Negotiable → La User Story peut être arbitrée par le client et l'équipe.
