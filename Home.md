@@ -12,8 +12,8 @@ Applcation en ligne, mettant en relation des enfants en difficultés scolaire, a
 - Estimable → L’équipe doit être en capacité d'estimer la User Story (planning poker avec la suite de Fibonacci 1, 2, 3, 5, 8...)
 - Small → La User Story est décrite précisément (à redécouper sinon).
 - Testable → Les critères d’acceptation de la User Story sont atteignables.
-### Prioriser les besoins/exigences du Backlog
-1. Méthode MoSCoW (voir [MoSCOW des US](https://github.com/Lob2018/Learn-Home/blob/main/MoSCOW%20des%20US.pdf))
+### [Prioriser les besoins/exigences du Backlog](https://github.com/Lob2018/Learn-Home/blob/main/MoSCOW%20des%20US.pdf)
+1. Méthode MoSCoW
 - “Must have”, les fonctionnalités indispensables.
 - “Should have”, les fonctionnalités importantes.
 - “Could have”, les fonctionnalités de confort.
