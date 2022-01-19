@@ -27,7 +27,7 @@ Applcation en ligne, mettant en relation des enfants en difficultés scolaire, a
    > \+ Réduction des risques (sécurité, conformité, erreurs, dépenses financières) et/ou activation de nouvelles opportunités
 
    > = **CoD**
-- **Durée** correspondant à l'estimation de la User story par l'équipe (critère E de INVEST, colonne Coût)
+- **Durée** correspondant à l'estimation de la User Story par l'équipe (critère E de INVEST, colonne Coût)
 - Calcul du WSJF :
    > **WSJF = CoD / Durée**
 
