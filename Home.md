@@ -22,14 +22,14 @@ Applcation en ligne, mettant en relation des enfants en difficultés scolaire, a
 - Calcul du CoD (Cost of Delay) : 
    >  Valeur métier (valeur de la fonctionnalité pour l’entreprise)
 
- > \+ Importance du délai de livraison
+   > \+ Importance du délai de livraison
 
- > \+ Réduction des risques (sécurité, conformité, erreurs, dépenses financières) et/ou activation de nouvelles opportunités
+   > \+ Réduction des risques (sécurité, conformité, erreurs, dépenses financières) et/ou activation de nouvelles opportunités
 
- > = **CoD**
+   > = **CoD**
 - **Durée** correspondant à l'estimation de la User story par l'équipe (critère E de INVEST, colonne Coût)
 - Calcul du WSJF :
- > **WSJF = CoD / Durée**
+   > **WSJF = CoD / Durée**
 
 ## Tâches
 ### Critères SMART
