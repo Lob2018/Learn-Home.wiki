@@ -18,7 +18,7 @@ Applcation en ligne, mettant en relation des enfants en difficultés scolaire, a
 - “Should have”, les fonctionnalités importantes.
 - “Could have”, les fonctionnalités de confort.
 - “Want to have but Won’t have”, les fonctionnalités souhaitables, mais reportées.
-2. Modèle de hiérarchisation WSJF Weighted Shortest Job First ou priorisation par l'effort (critère E de INVEST, colonne Valeur)
+2. Modèle de hiérarchisation WSJF Weighted Shortest Job First ou priorisation par l'effort (critère V de INVEST, colonne Valeur)
 - Calcul du CoD (Cost of Delay) : 
    >  Valeur métier (valeur de la fonctionnalité pour l’entreprise)
 
